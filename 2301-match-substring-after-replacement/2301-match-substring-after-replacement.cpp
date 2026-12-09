@@ -7,12 +7,11 @@ public:
             mp[mappings[i][0]].insert(mappings[i][1]);
         }
         for(int i=0;i<s.size() - sub.size()+1;i++){
-            string temp = s.substr(i,n);
             bool isPossible = true;
             for(int j = 0;j<n;j++){
-                if(temp[j]!=sub[j]){
+                if(s[i+j]!=sub[j]){
                     char to_replace = sub[j];
-                    char replace_with = temp[j];
+                    char replace_with = s[i+j];
                     const set<char>& possibleChoices = mp[to_replace];
                     if(possibleChoices.find(replace_with) == possibleChoices.end()){
                         isPossible = false;
