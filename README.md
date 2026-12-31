@@ -1361,6 +1361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/yashi2407/Leetcode-Submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1192-critical-connections-in-a-network](https://github.com/yashi2407/Leetcode-Submissions/tree/master/1192-critical-connections-in-a-network) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/yashi2407/Leetcode-Submissions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1791-find-center-of-star-graph](https://github.com/yashi2407/Leetcode-Submissions/tree/master/1791-find-center-of-star-graph) |
 | [2101-detonate-the-maximum-bombs](https://github.com/yashi2407/Leetcode-Submissions/tree/master/2101-detonate-the-maximum-bombs) |
 ## Game Theory
 |  |
