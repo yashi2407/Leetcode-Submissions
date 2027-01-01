@@ -40,7 +40,7 @@ public:
         for (int i = -1; i <= 1; i++) {
             int nextJump = k + i;
 
-            // if (nextJump <= 0) continue;
+            if (nextJump <= 0) continue;
 
             int nextStoneUnit = stones[index] + nextJump;
             int nextIndex = valueExist(stones, nextStoneUnit, index + 1);
